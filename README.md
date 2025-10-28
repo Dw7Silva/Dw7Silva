@@ -55,7 +55,7 @@ Meu objetivo é evoluir como **Desenvolvedor Full Stack**, com ênfase em **Back
 
 #### 🗄️ Banco de Dados
 <img align="left" alt="MySQL" title="MySQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"/>
-<img align="left" alt="SQL Workbench" title="SQL Workbench" width="30px" style="padding-right: 10px;" src="https://img.icons8.com/?size=100&id=13441&format=png&color=000000"/>
+<img align="left" alt="SQL Workbench" title="SQL Workbench" width="30px" style="padding-right: 10px;" src="https://images.icon-icons.com/1381/PNG/512/mysqlworkbench_93532.png"/>
 <br/>
 <br/>
 
